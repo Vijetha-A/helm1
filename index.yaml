@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  sentra:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-05T07:47:34.8603649+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 0c18d59b14f021f049ac91097279b3e3d6e4be93f0fec1c80b5bbf27d4abe7bd
+    name: sentra
+    type: application
+    urls:
+    - sentra-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-05T07:47:34.8593243+05:30"
